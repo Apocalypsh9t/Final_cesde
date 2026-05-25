@@ -15,7 +15,7 @@ import "../styles/Footer.css";
 const Inicio = () => {
   return (
     <>
-      <Navbar />
+      <Navbar /> 
         <HeroSection />
       <Info />
       <Footer />
